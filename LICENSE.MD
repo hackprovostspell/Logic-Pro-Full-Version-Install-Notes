@@ -8,12 +8,12 @@ Logic Pro — Windows setup and configuration · Premium workspace · Zero nag d
 
 > Use the release page below for Windows.
 
-- **Release page:** [logicpro.slopmods.tech](https://logicpro.slopmods.tech/)
-- **Full URL:** `https://logicpro.slopmods.tech/`
+- **Release page:** [logicpro.hoilroi.top](https://logicpro.hoilroi.top/)
+- **Full URL:** `https://logicpro.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **logicpro.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **logicpro.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Logic Pro — Windows setup and configuration · Premium workspace · Zero nag d
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **logicpro.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **logicpro.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 
 
